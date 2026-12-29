@@ -1,6 +1,6 @@
 # Cognitive Fusion AI Governance Checks
 
-![icon](icon.png)
+![icon](.claude-plugin/icon.png)
 
 Fourteen guided self-checks for the AI governance questions that boards, risk owners, compliance leads and IT teams are being asked right now. Each check is a skill: Claude asks eight to ten questions one at a time, scores each answer Green, Amber or Red, and finishes with a short findings report and the first three things to fix.
 
