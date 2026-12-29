@@ -1,0 +1,25 @@
+{
+  "name": "cognitive-fusion-governance-checks",
+  "displayName": "Cognitive Fusion AI Governance Checks",
+  "version": "1.0.0",
+  "description": "Fourteen guided Green/Amber/Red self-checks for AI governance: insurance exclusions, model retirements, agentic browsers, orphaned agents, Texas TRAIGA, bank model risk and more. Each runs as a short interview and ends in a findings report.",
+  "author": {
+    "name": "CognitiveFusion Systems LC",
+    "email": "djj@cognitivefusion.systems",
+    "url": "https://cognitivefusion.systems"
+  },
+  "homepage": "https://cognitivefusion.systems/kits/",
+  "repository": "https://github.com/djaredj/cognitive-fusion-governance-checks",
+  "license": "CC-BY-NC-ND-4.0",
+  "keywords": [
+    "ai-governance",
+    "compliance",
+    "risk",
+    "insurance",
+    "model-risk",
+    "self-assessment"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://github.com/djaredj/cognitive-fusion-governance-checks#readme",
+  "supportUrl": "https://github.com/djaredj/cognitive-fusion-governance-checks/issues"
+}

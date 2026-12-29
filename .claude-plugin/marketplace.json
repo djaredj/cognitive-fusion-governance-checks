@@ -1,0 +1,14 @@
+{
+  "name": "cognitive-fusion",
+  "description": "Free AI governance self-checks from Cognitive Fusion.",
+  "owner": {
+    "name": "CognitiveFusion Systems LC",
+    "email": "djj@cognitivefusion.systems"
+  },
+  "plugins": [
+    {
+      "name": "cognitive-fusion-governance-checks",
+      "source": "./"
+    }
+  ]
+}
