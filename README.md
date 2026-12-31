@@ -2,7 +2,7 @@
 
 ![icon](.claude-plugin/icon.png)
 
-Fourteen guided self-checks for the AI governance questions that boards, risk owners, compliance leads and IT teams are being asked right now. Each check is a skill: Claude asks eight to ten questions one at a time, scores each answer Green, Amber or Red, and finishes with a short findings report and the first three things to fix.
+Fifteen guided self-checks for the AI and security governance questions that boards, risk owners, compliance leads and IT teams are being asked right now. Each check is a skill: Claude asks eight to ten questions one at a time, scores each answer Green, Amber or Red, and finishes with a short findings report and the first three things to fix.
 
 The checks are complete on their own. Nothing to buy, no account, no setup.
 
@@ -27,6 +27,7 @@ The checks are complete on their own. Nothing to buy, no account, no setup.
 | `human-in-the-loop-reality-check` | Human-in-the-Loop Reality Check | Three numbers that show whether your human reviewer counts |
 | `model-sunset-check` | The Model Sunset Check | Which of your production prompts depend on a model with a shutdown date? |
 | `nine-second-gate-check` | The 9-Second Gate Check | Can one AI agent delete production and the backups? |
+| `test-environment-exposure-check` | Test Environment Exposure Check | Could one stolen employee login reach your crown jewels through a test environment? |
 | `orphaned-agent-sweep` | Orphaned Agent Sweep | What still runs under the names of people who left? |
 | `out-of-scope-ai-check` | The Out-of-Scope AI Check | Which of your AI tools fell out of your model inventory on April 17? |
 | `synthetic-content-disclosure-check` | The Synthetic Content Disclosure Check | Do your AI-made images, video, audio and text carry the labels the EU now expects? |
@@ -38,7 +39,8 @@ The checks are complete on their own. Nothing to buy, no account, no setup.
 2. "We still call gpt-5 in two production workflows. Run the model sunset check with me."
 3. "Our bank's model inventory dropped our generative AI tools in April. Walk me through the out-of-scope AI check."
 4. "Do the orphaned agent sweep for a 200-person company that uses Copilot agents and Zapier."
-5. "We deploy AI in Texas. Run the TRAIGA evidence check and write up the findings."
+5. "Run the test environment exposure check before the long weekend. We keep model files in staging."
+6. "We deploy AI in Texas. Run the TRAIGA evidence check and write up the findings."
 
 ## Where to find it
 
