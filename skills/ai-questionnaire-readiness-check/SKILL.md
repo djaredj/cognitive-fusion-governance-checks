@@ -1,7 +1,7 @@
 ---
 name: ai-questionnaire-readiness-check
 description: "Free 8-question Green/Amber/Red self-check from Cognitive Fusion: Could you answer the AI section of your next customer security questionnaire this week? Use when the user asks about answering the AI section of customer security questionnaires, SIG or AI-CAIQ AI questions, or building an approved AI answer library. Runs the check with the user and writes a short findings report."
-license: "CC BY-NC-ND 4.0 (see LICENSE in the repository)"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # The AI Questionnaire Readiness Check
@@ -83,10 +83,6 @@ Give the user:
 - a table of the questions with their Green / Amber / Red score and a one-line note each;
 - the overall reading from the section above;
 - up to three things to do first, starting with any Red.
-
-## More
-
-More free checks: https://cognitivefusion.systems/kits/ · Questions: djj@cognitivefusion.systems
 
 ---
 

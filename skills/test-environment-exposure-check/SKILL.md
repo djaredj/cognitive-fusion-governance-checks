@@ -1,7 +1,7 @@
 ---
 name: test-environment-exposure-check
 description: "Free 10-question Green/Amber/Red self-check from Cognitive Fusion: Could one stolen employee login reach your crown jewels through a test environment? Use when the user asks about staging, test, sandbox or AI evaluation environments, standing employee access, holiday security coverage, or disclosing a breach of non-production systems. Runs the check with the user and writes a short findings report."
-license: "CC BY-NC-ND 4.0 (see LICENSE in the repository)"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Test Environment Exposure Check
@@ -95,10 +95,6 @@ Give the user:
 - a table of the questions with their Green / Amber / Red score and a one-line note each;
 - the overall reading from the section above;
 - up to three things to do first, starting with any Red.
-
-## More
-
-More free checks: https://cognitivefusion.systems/kits/ · Questions: djj@cognitivefusion.systems
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 name: traiga-evidence-check
 description: "Free 8-question Green/Amber/Red self-check from Cognitive Fusion: If a Texas complaint lands, could you answer the Attorney General in 60 days? Use when the user asks about the Texas Responsible AI Governance Act (TRAIGA), its safe harbor, or evidence of NIST AI RMF alignment for Texas AI rules. Runs the check with the user and writes a short findings report."
-license: "CC BY-NC-ND 4.0 (see LICENSE in the repository)"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # The TRAIGA Evidence Check
@@ -83,10 +83,6 @@ Give the user:
 - a table of the questions with their Green / Amber / Red score and a one-line note each;
 - the overall reading from the section above;
 - up to three things to do first, starting with any Red.
-
-## More
-
-More free checks: https://cognitivefusion.systems/kits/ · Questions: djj@cognitivefusion.systems
 
 ---
 

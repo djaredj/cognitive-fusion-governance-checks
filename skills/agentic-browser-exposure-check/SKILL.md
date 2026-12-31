@@ -1,7 +1,7 @@
 ---
 name: agentic-browser-exposure-check
 description: "Free 8-question Green/Amber/Red self-check from Cognitive Fusion: Can a browser act inside your logged-in apps without anyone deciding it should? Use when the user asks about AI browsers, AI sidebars and agent modes in Chrome or Edge, AI browser extensions or desktop AI apps that browse, and whether to allow, scope or block them. Runs the check with the user and writes a short findings report."
-license: "CC BY-NC-ND 4.0 (see LICENSE in the repository)"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # The Agentic Browser Exposure Check
@@ -83,10 +83,6 @@ Give the user:
 - a table of the questions with their Green / Amber / Red score and a one-line note each;
 - the overall reading from the section above;
 - up to three things to do first, starting with any Red.
-
-## More
-
-More free checks: https://cognitivefusion.systems/kits/ · Questions: djj@cognitivefusion.systems
 
 ---
 

@@ -56,7 +56,7 @@ Questions or problems: open an issue or email djj@cognitivefusion.systems. More 
 
 ## License
 
-[CC BY-NC-ND 4.0](LICENSE): free to use and share with credit; no commercial redistribution or modified versions.
+CC BY-NC-ND 4.0: free to use and share with credit; no commercial redistribution or modified versions.
 
 ---
 

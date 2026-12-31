@@ -1,7 +1,7 @@
 ---
 name: human-in-the-loop-reality-check
 description: "Free 5-question Green/Amber/Red self-check from Cognitive Fusion: Three numbers that show whether your human reviewer counts Use when the user asks about whether human review of automated or AI decisions is meaningful, CCPA ADMT or Colorado SB 26-189 human review, or hiring, lending, housing or insurance decisions made with AI. Runs the check with the user and writes a short findings report."
-license: "CC BY-NC-ND 4.0 (see LICENSE in the repository)"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Human-in-the-Loop Reality Check
@@ -65,10 +65,6 @@ Give the user:
 - a table of the questions with their Green / Amber / Red score and a one-line note each;
 - the overall reading from the section above;
 - up to three things to do first, starting with any Red.
-
-## More
-
-More free checks: https://cognitivefusion.systems/kits/ · Questions: djj@cognitivefusion.systems
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 name: ai-exclusion-gap-check
 description: "Free 10-question Green/Amber/Red self-check from Cognitive Fusion: Ten questions to ask before you sign your next renewal. Use when the user asks about AI exclusions in liability or cyber insurance, ISO CG 40 47 endorsements, or reviewing a policy renewal for AI coverage gaps. Runs the check with the user and writes a short findings report."
-license: "CC BY-NC-ND 4.0 (see LICENSE in the repository)"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # AI Exclusion Gap Check
@@ -95,10 +95,6 @@ Give the user:
 - a table of the questions with their Green / Amber / Red score and a one-line note each;
 - the overall reading from the section above;
 - up to three things to do first, starting with any Red.
-
-## More
-
-More free checks: https://cognitivefusion.systems/kits/ · Questions: djj@cognitivefusion.systems
 
 ---
 

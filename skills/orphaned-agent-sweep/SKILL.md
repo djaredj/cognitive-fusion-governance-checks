@@ -1,7 +1,7 @@
 ---
 name: orphaned-agent-sweep
 description: "Free 5-question Green/Amber/Red self-check from Cognitive Fusion: What still runs under the names of people who left? Use when the user asks about offboarding, leavers, AI agents, automations, API keys or OAuth grants left behind by people who left or changed roles. Runs the check with the user and writes a short findings report."
-license: "CC BY-NC-ND 4.0 (see LICENSE in the repository)"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Orphaned Agent Sweep
@@ -65,10 +65,6 @@ Give the user:
 - a table of the questions with their Green / Amber / Red score and a one-line note each;
 - the overall reading from the section above;
 - up to three things to do first, starting with any Red.
-
-## More
-
-More free checks: https://cognitivefusion.systems/kits/ · Questions: djj@cognitivefusion.systems
 
 ---
 

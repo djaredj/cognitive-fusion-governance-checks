@@ -1,7 +1,7 @@
 ---
 name: nine-second-gate-check
 description: "Free 10-question Green/Amber/Red self-check from Cognitive Fusion: Can one AI agent delete production and the backups? Use when the user asks about whether an AI agent or automation can take destructive or irreversible actions, delete production data or backups, or needs an approval gate. Runs the check with the user and writes a short findings report."
-license: "CC BY-NC-ND 4.0 (see LICENSE in the repository)"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # The 9-Second Gate Check
@@ -95,10 +95,6 @@ Give the user:
 - a table of the questions with their Green / Amber / Red score and a one-line note each;
 - the overall reading from the section above;
 - up to three things to do first, starting with any Red.
-
-## More
-
-More free checks: https://cognitivefusion.systems/kits/ · Questions: djj@cognitivefusion.systems
 
 ---
 

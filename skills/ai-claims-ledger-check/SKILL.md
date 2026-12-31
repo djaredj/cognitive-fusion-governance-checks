@@ -1,7 +1,7 @@
 ---
 name: ai-claims-ledger-check
 description: "Free 12-question Green/Amber/Red self-check from Cognitive Fusion: Twelve AI claims to trace to evidence before your 10-K Use when the user asks about checking public AI claims in a 10-K, earnings call, website or investor deck against evidence, AI-washing or SEC AI disclosure risk. Runs the check with the user and writes a short findings report."
-license: "CC BY-NC-ND 4.0 (see LICENSE in the repository)"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # AI Claims Ledger Check
@@ -107,10 +107,6 @@ Give the user:
 - a table of the questions with their Green / Amber / Red score and a one-line note each;
 - the overall reading from the section above;
 - up to three things to do first, starting with any Red.
-
-## More
-
-More free checks: https://cognitivefusion.systems/kits/ · Questions: djj@cognitivefusion.systems
 
 ---
 

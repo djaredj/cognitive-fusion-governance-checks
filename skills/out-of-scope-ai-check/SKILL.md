@@ -1,7 +1,7 @@
 ---
 name: out-of-scope-ai-check
 description: "Free 8-question Green/Amber/Red self-check from Cognitive Fusion: Which of your AI tools fell out of your model inventory on April 17? Use when the user asks about bank model risk management scope for generative and agentic AI, SR 26-2, or who owns AI tools outside model-risk scope at a bank. Runs the check with the user and writes a short findings report."
-license: "CC BY-NC-ND 4.0 (see LICENSE in the repository)"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # The Out-of-Scope AI Check
@@ -83,10 +83,6 @@ Give the user:
 - a table of the questions with their Green / Amber / Red score and a one-line note each;
 - the overall reading from the section above;
 - up to three things to do first, starting with any Red.
-
-## More
-
-More free checks: https://cognitivefusion.systems/kits/ · Questions: djj@cognitivefusion.systems
 
 ---
 

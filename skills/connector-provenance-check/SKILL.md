@@ -1,7 +1,7 @@
 ---
 name: connector-provenance-check
 description: "Free 8-question Green/Amber/Red self-check from Cognitive Fusion: Every connector your agents use is a vendor that never went through onboarding Use when the user asks about MCP servers, AI connectors or plugins as third-party vendors, shadow MCP, or vendor risk for AI tool integrations. Runs the check with the user and writes a short findings report."
-license: "CC BY-NC-ND 4.0 (see LICENSE in the repository)"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # The Connector Provenance Check
@@ -83,10 +83,6 @@ Give the user:
 - a table of the questions with their Green / Amber / Red score and a one-line note each;
 - the overall reading from the section above;
 - up to three things to do first, starting with any Red.
-
-## More
-
-More free checks: https://cognitivefusion.systems/kits/ · Questions: djj@cognitivefusion.systems
 
 ---
 
