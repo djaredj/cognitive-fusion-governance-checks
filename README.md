@@ -40,11 +40,9 @@ The checks are complete on their own. Nothing to buy, no account, no setup.
 4. "Do the orphaned agent sweep for a 200-person company that uses Copilot agents and Zapier."
 5. "We deploy AI in Texas. Run the TRAIGA evidence check and write up the findings."
 
-## Install
+## Where to find it
 
-- **Claude (claude.ai, desktop, Cowork):** add it from the plugin directory once listed.
-- **Claude Code:** `/plugin install cognitive-fusion-governance-checks --marketplace djaredj/cognitive-fusion-governance-checks`
-- **Other agents (Codex, Cursor and more):** the same skills are in [cognitive-fusion-free-checks](https://github.com/djaredj/cognitive-fusion-free-checks) for `npx skills add`.
+In Claude, open the plugin directory and search for Cognitive Fusion AI Governance Checks.
 
 ## Keeping the checks current
 

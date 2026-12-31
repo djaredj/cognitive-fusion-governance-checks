@@ -8,7 +8,7 @@ license: "CC BY-NC-ND 4.0 (see LICENSE in the repository)"
 
 *Every connector your agents use is a vendor that never went through onboarding*
 
-AI agents reach your systems through connectors: MCP servers, plugins, tool integrations and API wrappers. Each one is code from a publisher, with credentials, running on your behalf. Most were installed by an engineer in an afternoon, not reviewed like a vendor.
+AI agents reach your systems through connectors: MCP servers, plugins, tool integrations and API wrappers. Each one is code from a publisher, with credentials, running on your behalf. Most were set up by an engineer in an afternoon, not reviewed like a vendor.
 
 Eight questions for your security, IT or third-party risk lead.
 

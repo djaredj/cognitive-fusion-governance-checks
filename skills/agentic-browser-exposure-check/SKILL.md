@@ -12,7 +12,7 @@ AI in the browser now lives in four places: standalone AI browsers, the AI sideb
 
 Eight questions for your security or IT lead.
 
-**Why it matters.** Gartner told CISOs in December 2025 to block AI browsers until enterprise-ready versions are available, citing data sent to cloud back ends and prompt-injected agent actions. The products have moved since: OpenAI retired its standalone ChatGPT Atlas browser on August 9, 2026 and moved its browser agent into the ChatGPT desktop app and a Chrome extension, so the exposure now sits in tools staff already use. A leftover Atlas install no longer receives security updates.
+**Why it matters.** Gartner told CISOs in December 2025 to block AI browsers until enterprise-ready versions are available, citing data sent to cloud back ends and prompt-injected agent actions. The products have moved since: OpenAI retired its standalone ChatGPT Atlas browser on August 9, 2026 and moved its browser agent into the ChatGPT desktop app and a Chrome extension, so the exposure now sits in tools staff already use. A leftover copy of Atlas no longer receives security updates.
 
 _Sources: Gartner, "Cybersecurity Must Block AI Browsers for Now" (Dec 1, 2025); OpenAI Help Center and The Register (Jul 10, 2026) on the Atlas retirement._
 
@@ -27,7 +27,7 @@ _Sources: Gartner, "Cybersecurity Must Block AI Browsers for Now" (Dec 1, 2025);
 
 ### 1. Do you know where AI can read or act in browsers on company devices?
 
-Check endpoint inventory for AI-first browsers (including retired ones still installed), AI extensions in mainstream browsers, and desktop AI apps with an in-app browser.
+Check endpoint inventory for AI-first browsers (including retired ones still on devices), AI extensions in mainstream browsers, and desktop AI apps with an in-app browser.
 
 **Scoring:** Green: inventory current. Amber: partial. Red: unknown.
 
@@ -49,7 +49,7 @@ A decision with an owner and a review date, not an absence of one.
 
 **Scoring:** Green: written, owned. Amber: verbal. Red: none.
 
-### 5. Can users install browsers or extensions without admin approval?
+### 5. Can users add browsers or extensions without admin approval?
 
 If they can, any block is advisory.
 
